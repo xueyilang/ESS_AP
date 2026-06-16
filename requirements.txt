@@ -1,0 +1,11 @@
+# 轻量起步依赖。现在不必全装，用到再启用。
+#   安装： pip install -r requirements.txt
+
+pydantic>=2            # 契约 schema 的定义与校验（contracts/）
+tzdata                 # Windows 上 zoneinfo 需要它提供时区数据（跨 OS 关键）
+python-dateutil>=2.8   # 解析多种时间戳格式
+
+# --- 用到再取消注释 ---
+# pandas>=2            # telemetry 特征聚合（data/features.py）
+# pytest>=8            # 单元测试，尤其是时区对齐的夏令时用例
+# anthropic>=0.40      # 在线诊断 agent 调 LLM

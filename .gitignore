@@ -1,0 +1,33 @@
+# --- 密钥 / 环境变量（绝不入库）---
+.env
+*.env
+!.env.example
+
+# --- 捕获的数据 / 案例语料（神圣资产，放在 git 之外的存储）---
+# 实际数据走数据库或云存储，git 只管代码。详见根 CLAUDE.md。
+var/
+data_store/
+case_store/
+*.parquet
+*.feather
+*.raw
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- IDE / 编辑器 ---
+.vscode/
+.idea/
+
+# --- 操作系统（跨 Win / Mac）---
+.DS_Store
+Thumbs.db
